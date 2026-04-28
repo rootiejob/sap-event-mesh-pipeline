@@ -1,0 +1,9 @@
+Drop proof screenshots here:
+
+- Event Mesh webhook dashboard showing topic + messages flowing
+- CPI iFlow monitoring showing:
+  - 1 success
+  - 1 schema-invalid → DLQ
+  - 1 sink 500 → 3 retries (1s,2s,4s) → DLQ
+- Sink receiving enriched payload showing `scanTimestampCet`
+

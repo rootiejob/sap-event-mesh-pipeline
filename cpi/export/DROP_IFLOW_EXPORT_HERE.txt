@@ -1,0 +1,5 @@
+Drop the exported CPI iFlow `.zip` here (Integration Suite → Design → Export).
+
+Recommended filename:
+`Task6_DiscoveryPipeline_<date>.zip`
+
